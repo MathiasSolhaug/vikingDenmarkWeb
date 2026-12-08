@@ -1,7 +1,9 @@
 ***3D showcase website***
 
-How to use:
-1. Run the command in terminal to download dependencies: npm install
+Link to access the live website online: https://mathiassolhaug.github.io/vikingDenmarkWeb/ 
+
+How to use locally:
+1. In terminal run: npm install
 2. Open the index.html file to access the website
 
 
