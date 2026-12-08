@@ -1,6 +1,6 @@
 ***3D showcase website***
 
-Link to access the live website online: https://mathiassolhaug.github.io/vikingDenmarkWeb/ 
+Link to access the live website using github pages: https://mathiassolhaug.github.io/vikingDenmarkWeb/ 
 
 How to use locally:
 1. In terminal run: npm install
